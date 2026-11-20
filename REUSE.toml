@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-FileCopyrightText: Euro-Office contributors
+
+version = 1
+
+# Files that can't hold our notice (.ps1, .hcl, .cfg, .m4, .spec, .iss, bake Dockerfiles): upstream, changed by us
+[[annotations]]
+path = [
+    "haproxy-1.4/cluster/haproxy.cfg",
+    "haproxy-1.4/proxy-https-to-http/haproxy.cfg",
+    "haproxy/active-active.cfg",
+    "haproxy/hot-standby.cfg",
+    "haproxy/minimal.cfg",
+    "haproxy/proxy-https-to-http.cfg",
+    "haproxy/proxy-to-virtual-path.cfg",
+]
+SPDX-FileCopyrightText = ["Ascensio System SIA", "Euro-Office contributors"]
+SPDX-License-Identifier = "AGPL-3.0-only"
