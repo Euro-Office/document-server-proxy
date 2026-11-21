@@ -3,7 +3,8 @@
 
 version = 1
 
-# Files that can't hold our notice (.ps1, .hcl, .cfg, .m4, .spec, .iss, bake Dockerfiles): upstream, changed by us
+# Upstream files the stamp has no comment style for (.cfg): changed by us, our notice added by hand (`#`)
+# aggregate: REUSE keeps Ascensio's copyright next to the in-file notice
 [[annotations]]
 path = [
     "haproxy-1.4/cluster/haproxy.cfg",
@@ -16,3 +17,4 @@ path = [
 ]
 SPDX-FileCopyrightText = ["Ascensio System SIA", "Euro-Office contributors"]
 SPDX-License-Identifier = "AGPL-3.0-only"
+precedence = "aggregate"
