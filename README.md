@@ -52,3 +52,9 @@ This repository contains the configuration files for the web-servers to proxy tr
 ### Traefik v2/v3
 
 - [Proxy to virtual path](traefik/v2-v3/proxy-to-virtual-path.yml)
+
+## Origin and licence
+
+document-server-proxy is based on the original ONLYOFFICE software developed by Ascensio System SIA ([ONLYOFFICE/document-server-proxy](https://github.com/ONLYOFFICE/document-server-proxy)). Euro-Office is not affiliated with, endorsed by, or sponsored by Ascensio System SIA. ONLYOFFICE is a trademark of Ascensio System SIA.
+
+document-server-proxy is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0-only) with the additional terms under its Section 7 in [LICENSE](LICENSE): retention of notices and attribution, modification notices, legal notices in user interfaces, no trademark licence, and CC BY-SA 4.0 for non-code content. The changes made by the Euro-Office contributors are tracked in the git history, see `MODIFICATIONS.txt`.
